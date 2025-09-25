@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aszinkron végrehajtás</title>
+</head>
+<body>
+    <script>
+        function B(){
+            setTimeout(() => {
+                console.log("B");
+            }, 1500);
+        }
+
+        console.log("A");
+        B();
+        console.log("C");
+
+    </script>
+</body>
+</html>
