@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ITunes Zene kereső app</title>
+</head>
+<body>
+    <h1>ITunes zene kereső alkalmazás</h1>
+
+    <div id="main">
+        <h2>Mit keressünk: </h2>
+        <input type="text" id="input-zene"/>
+        <button id="btn-kereses">Keresés</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Előadó</th>
+                <th>Zene címe</th>
+                <th>Kiadás éve</th>
+                <th>Zene típus</th>
+            </tr>
+        </thead>
+        <tbody id="zenek"></tbody>
+    </table>
+    <script src="scripts.js"></script>
+</body>
+</html>
